@@ -31,20 +31,20 @@
 <div class="cont_info_log_sign_up">
       <div class="col_md_login">
 <div class="cont_ba_opcitiy">
-        
-        <h2>YOUR ANSWER</h2>  
-  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> 
+<h2>FELLAMAKER2000</h2>        
+        <h2></h2>  
+  <p>Create your fella</p> 
   <button class="btn_login" onclick="change_to_login()">CONTINUE</button>
   </div>
   </div>
 <div class="col_md_sign_up">
 <div class="cont_ba_opcitiy">
-  <h2>RESPONSE</h2>
+  <h2>OUTPUT</h2>
 
+  <h3 id="phraseOutput"></h3>
+  <p id="output">. . .</p>
   
-  <p id="output">output paragraph</p>
-  
-  <button class="btn_sign_up" onclick="change_to_sign_up()">CLEAR</button>
+  <button class="btn_sign_up" value="Reload Page" onclick="reload">CLEAR</button>
 </div>
   </div>
        </div>
@@ -61,27 +61,46 @@
        <img src="https://files.catbox.moe/im27tl.png" alt="" />
        </div>
  <div class="cont_form_login">
-<a href="#" onclick="hidden_login_and_sign_up()" ><i class="material-icons">&#xE5C4;</i></a>
-   <h2>LOGIN</h2>
-   <label id="guilds">sdwedwedwdwewededwdededwd</label>
-   <br>
-   <select id="guilds">
-    <option>1</option>
-    <option>1</option>
-    <option>1</option>
-    <option>1</option>
+<!-- <a href="#" onclick="hidden_login_and_sign_up()" ><i class="material-icons">&#xE5C4;</i></a><br> -->
+ <h2 id="thingle">The Makings!</h2>
+<br>
+    <label class="input-title" id="fellaName">What do you wanna name them?</label><br>
+    <input id="nameSelect" type="text" placeholder="Their name . . ."><br><br>
+       <label class="input-title" id="guilds">What guild are they in?</label><br>
+   <select id="guildSelect">
+    <option>Chaos Cultists</option>
+    <option>Elite Knights</option>
+    <option>Kai Legion</option>
+    <option>The Eggroost Observatory</option>
     </select><br><br>
-    <input type="text" placeholder="And you are?">
- <!-- <input type="text" placeholder="Email" />
-<input type="password" placeholder="Password" /> -->
-<button class="btn_login" onclick="change_to_login()">SUBMIT</button>
+
+    <div>
+      <label class="input-title" id="raceSelect">Whats their race?</label><br>
+      <input type="radio" name="race" value="human">Human<br>
+      <input type="radio" name="race" value="vampire">Vampire<br>
+      <input type="radio" name="race" value="fire imp">Fire imp<br>
+      <input type="radio" name="race" value="ice imp">Ice imp<br>
+    </div>
+<br>
+    <div> 
+      <label class="input-title" id="areas">Whats their favorite area(s)?</label><br>
+      
+      <!-- this list will be extended next class -->
+       <select id="areaSelect">
+        <option>The Prairie</option>
+        <option>Forest</option>
+        <option>Big Bay</option>
+        <option>The Suslands/Savannah</option>
+        <option>Deadly Swamp</option>
+       </select><br><br>
+    </div>
+<!-- might change this below vvvvvvvvvvvvvvvvv -->
+    <label class="input-title" id="phraseAsk">What's their favorite thing to say?</label>
+    <input id="phraseSelect" type="text" placeholder="I'm feeling randy.">
+<button id="submit" class="btn_login" onclick="create()">SUBMIT</button>
   </div>
   
-   <div class="cont_form_sign_up">
-<a href="#" onclick="hidden_login_and_sign_up()"><i class="material-icons">&#xE5C4;</i></a>
-     <h2>SIGN UP</h2>
-       
-<button class="btn_sign_up" onclick="change_to_sign_up()">SIGN UP</button>
+
 
   </div>
 

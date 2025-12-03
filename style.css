@@ -13,6 +13,10 @@
   font-family: "Open Sans", sans-serif;
 }
 
+
+.input-title{
+  text-align: center;
+}
 .cotn_principal {
   position: absolute;
   width: 100%;
@@ -313,6 +317,9 @@ background text
   -ms-transition: all 0.5s;
   -o-transition: all 0.5s;
   transition: all 0.5s;
+  height: 400px;
+  overflow-x: hidden;
+  overflow-y: scroll;
 }
 
 .cont_forms_active_login {
