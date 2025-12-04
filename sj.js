@@ -7,8 +7,10 @@ let race = document.querySelectorAll("input[type='radio']");
 let area = document.getElementById("areaSelect");
 let phrase = document.getElementById("phraseSelect");
 let sub = document.getElementById("submit");
+let cle = document.getElementById("clear");
 let chosen;
 sub.addEventListener('click', create);
+cle.addEventListener('click', refresh);
 
 const time_to_show_login = 400;
 const time_to_hidden_login = 200;
@@ -31,27 +33,13 @@ setTimeout(function(){  document.querySelector('.cont_form_login').style.opacity
         chosen = race[i].value;
       }
     }
+    document.getElementById("title").style.display = "none";
     var picked = area.options[area.selectedIndex].text;
     var selected = guild.options[guild.selectedIndex].text;
-
-     document.getElementById("output").innerHTML =  theirName.value  + " is a/an " + chosen + " who is a member of the " + selected + ". They enjoy lounging around at the " + picked + "." ;
+    document.getElementById("phraseOutput").innerHTML = "\"" + phrase.value + "\"";
+    document.getElementById("output").innerHTML =  theirName.value  + " is a/an " + chosen + " who is a member of the " + selected + ". They enjoy lounging around at " + picked + "." ;
   }
-//   const time_to_show_sign_up = 100;
-//   const time_to_hidden_sign_up = 400;
 
-
-// const time_to_hidden_all = 500;
-
-// function hidden_login_and_sign_up() {
-
-// document.querySelector('.cont_forms').className = "cont_forms";  
-// document.querySelector('.cont_form_sign_up').style.opacity = "0";               
-// document.querySelector('.cont_form_login').style.opacity = "0"; 
-
-// setTimeout(function(){
-// document.querySelector('.cont_form_sign_up').style.display = "none";
-// document.querySelector('.cont_form_login').style.display = "none";
-// },time_to_hidden_all);  
-  
-//   }
- 
+  function refresh(){
+    window.location.reload();
+  }
