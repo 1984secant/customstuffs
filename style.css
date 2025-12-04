@@ -22,7 +22,13 @@
 #thingle {
   font-size: 30px;
 }
-
+ #little {
+  font-size: 10px;
+  color: #FFF;
+ }
+ #small {
+  color: #76abf0
+ }
 
 .cotn_principal {
   position: absolute;
